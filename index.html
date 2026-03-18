@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ჩემი საყვარელი ფილმები</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🎬 ჩემი საყვარელი ფილმები</h1>
+
+    <form id="movie-form">
+      <input type="text" id="title" placeholder="ფილმის სახელი" required />
+      <input type="number" id="year" placeholder="წელი" required />
+      <button type="submit">დამატება</button>
+    </form>
+
+    <button id="clear-btn">ყველას წაშლა</button>
+
+    <ul id="movie-list"></ul>
+
+    <script src="storage.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
